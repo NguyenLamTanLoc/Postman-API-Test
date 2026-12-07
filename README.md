@@ -1,10 +1,8 @@
 # Postman-API-Test
 Everything related to Swagger Petstore API testing project is put here
 
-========================================================================
                  HƯỚNG DẪN KIỂM THỬ API VỚI POSTMAN
                      Dự án: KTPM's Project (Swagger Petstore)
-========================================================================
 
 1. GIỚI THIỆU TỔNG QUAN
 ------------------------------------------------------------------------
